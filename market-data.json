@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-01T16:53:16.859Z",
-  "updatedAtCN": "2026-12-02 00:53",
+  "updatedAt": "2026-12-02T22:15:32.892Z",
+  "updatedAtCN": "2026-12-03 06:15",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3653.22",
-      "changePct": "-0.58"
+      "price": "3667.76",
+      "changePct": "0.40"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 562,
     "limitDown": 0,
-    "rise": 764,
-    "fall": 1521
+    "rise": 1487,
+    "fall": 789
   },
   "sectorFlow": [
     {
-      "name": "有色金属",
-      "netInflow": "18.11亿",
-      "changePct": "2.05%"
+      "name": "计算机",
+      "netInflow": "52.78亿",
+      "changePct": "3.16%"
     },
     {
-      "name": "小金属",
-      "netInflow": "12.67亿",
-      "changePct": "4.09%"
+      "name": "电子",
+      "netInflow": "35.36亿",
+      "changePct": "0.68%"
     },
     {
-      "name": "稀土",
-      "netInflow": "11.83亿",
-      "changePct": "13.35%"
+      "name": "IT服务Ⅲ",
+      "netInflow": "34.53亿",
+      "changePct": "4.75%"
     },
     {
-      "name": "被动元件",
-      "netInflow": "9.87亿",
-      "changePct": "4.23%"
+      "name": "IT服务Ⅱ",
+      "netInflow": "34.53亿",
+      "changePct": "4.75%"
     },
     {
-      "name": "房地产",
-      "netInflow": "6.60亿",
-      "changePct": "4.06%"
+      "name": "机械设备",
+      "netInflow": "31.59亿",
+      "changePct": "2.07%"
     }
   ],
   "status": "ok"
