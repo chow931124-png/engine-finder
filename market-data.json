@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-04T01:37:39.800Z",
-  "updatedAtCN": "2026-12-04 09:37",
-  "isTrading": true,
+  "updatedAt": "2026-12-04T13:38:27.616Z",
+  "updatedAtCN": "2026-12-04 21:38",
+  "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3670.29",
-      "changePct": "0.17"
+      "price": "3618.69",
+      "changePct": "-1.24"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 0,
     "limitDown": 0,
-    "rise": 839,
-    "fall": 1385
+    "rise": 0,
+    "fall": 0
   },
   "sectorFlow": [],
   "status": "ok"
