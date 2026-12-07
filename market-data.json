@@ -1,21 +1,47 @@
 {
-  "updatedAt": "2026-12-04T13:38:27.616Z",
-  "updatedAtCN": "2026-12-04 21:38",
+  "updatedAt": "2026-12-07T09:16:41.189Z",
+  "updatedAtCN": "2026-12-07 17:16",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3618.69",
-      "changePct": "-1.24"
+      "price": "3600.62",
+      "changePct": "-0.50"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 0,
+    "limitUp": 567,
     "limitDown": 0,
-    "rise": 0,
-    "fall": 0
+    "rise": 743,
+    "fall": 1543
   },
-  "sectorFlow": [],
+  "sectorFlow": [
+    {
+      "name": "食品饮料",
+      "netInflow": "20.09亿",
+      "changePct": "4.04%"
+    },
+    {
+      "name": "白酒Ⅲ",
+      "netInflow": "16.18亿",
+      "changePct": "6.88%"
+    },
+    {
+      "name": "白酒Ⅱ",
+      "netInflow": "16.18亿",
+      "changePct": "6.88%"
+    },
+    {
+      "name": "其他电子Ⅲ",
+      "netInflow": "9.65亿",
+      "changePct": "5.59%"
+    },
+    {
+      "name": "其他电子Ⅱ",
+      "netInflow": "9.65亿",
+      "changePct": "5.59%"
+    }
+  ],
   "status": "ok"
 }
