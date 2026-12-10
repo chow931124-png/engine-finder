@@ -1,47 +1,21 @@
 {
-  "updatedAt": "2026-12-09T12:11:54.374Z",
-  "updatedAtCN": "2026-12-09 20:11",
+  "updatedAt": "2026-12-10T14:57:06.400Z",
+  "updatedAtCN": "2026-12-10 22:57",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3635.07",
-      "changePct": "-0.12"
+      "price": "3652.71",
+      "changePct": "0.49"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 567,
+    "limitUp": 0,
     "limitDown": 0,
-    "rise": 519,
-    "fall": 1798
+    "rise": 0,
+    "fall": 0
   },
-  "sectorFlow": [
-    {
-      "name": "其他计算机设备",
-      "netInflow": "19.08亿",
-      "changePct": "5.35%"
-    },
-    {
-      "name": "计算机设备",
-      "netInflow": "18.63亿",
-      "changePct": "4.64%"
-    },
-    {
-      "name": "数字芯片设计",
-      "netInflow": "9.14亿",
-      "changePct": "0.98%"
-    },
-    {
-      "name": "光学元件",
-      "netInflow": "6.25亿",
-      "changePct": "3.99%"
-    },
-    {
-      "name": "林业Ⅲ",
-      "netInflow": "5.40亿",
-      "changePct": "26.38%"
-    }
-  ],
+  "sectorFlow": [],
   "status": "ok"
 }
