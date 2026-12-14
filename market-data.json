@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-11T15:58:17.110Z",
-  "updatedAtCN": "2026-12-11 23:58",
+  "updatedAt": "2026-12-14T15:04:19.348Z",
+  "updatedAtCN": "2026-12-14 23:04",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3629.10",
-      "changePct": "-0.65"
+      "price": "3632.59",
+      "changePct": "0.10"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 1293,
-    "fall": 989
+    "rise": 0,
+    "fall": 0
   },
   "sectorFlow": [
     {
-      "name": "电力",
-      "netInflow": "17.87亿",
-      "changePct": "4.96%"
+      "name": "汽车",
+      "netInflow": "35.30亿",
+      "changePct": "5.02%"
     },
     {
-      "name": "半导体设备",
-      "netInflow": "17.52亿",
-      "changePct": "2.78%"
+      "name": "电力设备",
+      "netInflow": "28.91亿",
+      "changePct": "2.84%"
     },
     {
-      "name": "公用事业",
-      "netInflow": "16.27亿",
-      "changePct": "4.02%"
+      "name": "汽车零部件",
+      "netInflow": "19.19亿",
+      "changePct": "3.73%"
     },
     {
-      "name": "电池",
-      "netInflow": "14.65亿",
-      "changePct": "3.75%"
+      "name": "电网设备",
+      "netInflow": "15.46亿",
+      "changePct": "4.58%"
     },
     {
-      "name": "锂电池",
-      "netInflow": "12.27亿",
-      "changePct": "5.31%"
+      "name": "机械设备",
+      "netInflow": "14.80亿",
+      "changePct": "1.25%"
     }
   ],
   "status": "ok"
