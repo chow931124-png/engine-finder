@@ -1,21 +1,47 @@
 {
-  "updatedAt": "2026-12-15T19:56:09.586Z",
-  "updatedAtCN": "2026-12-16 03:56",
+  "updatedAt": "2026-12-16T11:59:44.762Z",
+  "updatedAtCN": "2026-12-16 19:59",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3627.56",
-      "changePct": "-0.14"
+      "price": "3622.14",
+      "changePct": "-0.15"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 0,
+    "limitUp": 576,
     "limitDown": 0,
-    "rise": 1017,
-    "fall": 1261
+    "rise": 631,
+    "fall": 1678
   },
-  "sectorFlow": [],
+  "sectorFlow": [
+    {
+      "name": "通信设备",
+      "netInflow": "60.20亿",
+      "changePct": "5.66%"
+    },
+    {
+      "name": "通信",
+      "netInflow": "56.68亿",
+      "changePct": "4.80%"
+    },
+    {
+      "name": "通信网络设备及器件",
+      "netInflow": "48.75亿",
+      "changePct": "6.34%"
+    },
+    {
+      "name": "电子",
+      "netInflow": "36.60亿",
+      "changePct": "1.04%"
+    },
+    {
+      "name": "消费电子",
+      "netInflow": "24.00亿",
+      "changePct": "6.15%"
+    }
+  ],
   "status": "ok"
 }
