@@ -1,21 +1,47 @@
 {
-  "updatedAt": "2026-12-17T06:47:56.211Z",
-  "updatedAtCN": "2026-12-17 14:47",
-  "isTrading": true,
+  "updatedAt": "2026-12-17T13:54:58.985Z",
+  "updatedAtCN": "2026-12-17 21:54",
+  "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3613.70",
-      "changePct": "-0.23"
+      "price": "3616.04",
+      "changePct": "-0.17"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 0,
+    "limitUp": 576,
     "limitDown": 0,
-    "rise": 0,
-    "fall": 0
+    "rise": 1041,
+    "fall": 1212
   },
-  "sectorFlow": [],
+  "sectorFlow": [
+    {
+      "name": "通信",
+      "netInflow": "37.58亿",
+      "changePct": "3.22%"
+    },
+    {
+      "name": "通信设备",
+      "netInflow": "35.57亿",
+      "changePct": "3.39%"
+    },
+    {
+      "name": "元件",
+      "netInflow": "25.65亿",
+      "changePct": "3.51%"
+    },
+    {
+      "name": "印制电路板",
+      "netInflow": "25.62亿",
+      "changePct": "3.93%"
+    },
+    {
+      "name": "通信网络设备及器件",
+      "netInflow": "21.35亿",
+      "changePct": "2.94%"
+    }
+  ],
   "status": "ok"
 }
