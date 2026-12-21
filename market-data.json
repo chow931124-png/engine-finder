@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-21T06:40:53.236Z",
-  "updatedAtCN": "2026-12-21 14:40",
-  "isTrading": true,
+  "updatedAt": "2026-12-21T16:28:55.996Z",
+  "updatedAtCN": "2026-12-22 00:28",
+  "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3625.46",
-      "changePct": "0.16"
+      "price": "3624.26",
+      "changePct": "0.12"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 1856,
-    "fall": 449
+    "rise": 1884,
+    "fall": 423
   },
   "sectorFlow": [
     {
       "name": "计算机",
-      "netInflow": "99.42亿",
-      "changePct": "7.26%"
+      "netInflow": "105.56亿",
+      "changePct": "7.09%"
     },
     {
       "name": "软件开发",
-      "netInflow": "47.68亿",
-      "changePct": "8.84%"
+      "netInflow": "51.60亿",
+      "changePct": "8.82%"
     },
     {
       "name": "传媒",
-      "netInflow": "40.79亿",
-      "changePct": "9.34%"
+      "netInflow": "43.43亿",
+      "changePct": "9.12%"
     },
     {
       "name": "横向通用软件",
-      "netInflow": "31.57亿",
-      "changePct": "11.98%"
+      "netInflow": "33.19亿",
+      "changePct": "11.79%"
     },
     {
       "name": "IT服务Ⅲ",
-      "netInflow": "28.56亿",
-      "changePct": "5.43%"
+      "netInflow": "29.98亿",
+      "changePct": "5.21%"
     }
   ],
   "status": "ok"
