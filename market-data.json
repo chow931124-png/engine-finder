@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-18T13:08:15.381Z",
-  "updatedAtCN": "2026-12-18 21:08",
-  "isTrading": false,
+  "updatedAt": "2026-12-21T06:40:53.236Z",
+  "updatedAtCN": "2026-12-21 14:40",
+  "isTrading": true,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3619.74",
-      "changePct": "0.10"
+      "price": "3625.46",
+      "changePct": "0.16"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 726,
-    "fall": 1527
+    "rise": 1856,
+    "fall": 449
   },
   "sectorFlow": [
     {
-      "name": "公用事业",
-      "netInflow": "12.65亿",
-      "changePct": "3.91%"
+      "name": "计算机",
+      "netInflow": "99.42亿",
+      "changePct": "7.26%"
     },
     {
-      "name": "电力",
-      "netInflow": "11.58亿",
-      "changePct": "4.04%"
+      "name": "软件开发",
+      "netInflow": "47.68亿",
+      "changePct": "8.84%"
     },
     {
-      "name": "火力发电",
-      "netInflow": "10.42亿",
-      "changePct": "10.21%"
+      "name": "传媒",
+      "netInflow": "40.79亿",
+      "changePct": "9.34%"
     },
     {
-      "name": "半导体材料",
-      "netInflow": "6.81亿",
-      "changePct": "3.35%"
+      "name": "横向通用软件",
+      "netInflow": "31.57亿",
+      "changePct": "11.98%"
     },
     {
-      "name": "社会服务",
-      "netInflow": "6.62亿",
-      "changePct": "5.29%"
+      "name": "IT服务Ⅲ",
+      "netInflow": "28.56亿",
+      "changePct": "5.43%"
     }
   ],
   "status": "ok"
