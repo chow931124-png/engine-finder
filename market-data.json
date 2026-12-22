@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-21T16:28:55.996Z",
-  "updatedAtCN": "2026-12-22 00:28",
+  "updatedAt": "2026-12-22T07:12:54.716Z",
+  "updatedAtCN": "2026-12-22 15:12",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3624.26",
-      "changePct": "0.12"
+      "price": "3603.06",
+      "changePct": "-0.58"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 576,
+    "limitUp": 0,
     "limitDown": 0,
-    "rise": 1884,
-    "fall": 423
+    "rise": 520,
+    "fall": 1788
   },
   "sectorFlow": [
     {
-      "name": "计算机",
-      "netInflow": "105.56亿",
-      "changePct": "7.09%"
+      "name": "食品饮料",
+      "netInflow": "10.46亿",
+      "changePct": "3.09%"
     },
     {
-      "name": "软件开发",
-      "netInflow": "51.60亿",
-      "changePct": "8.82%"
+      "name": "稀土",
+      "netInflow": "9.17亿",
+      "changePct": "11.50%"
     },
     {
-      "name": "传媒",
-      "netInflow": "43.43亿",
-      "changePct": "9.12%"
+      "name": "白酒Ⅲ",
+      "netInflow": "8.82亿",
+      "changePct": "5.77%"
     },
     {
-      "name": "横向通用软件",
-      "netInflow": "33.19亿",
-      "changePct": "11.79%"
+      "name": "白酒Ⅱ",
+      "netInflow": "8.82亿",
+      "changePct": "5.77%"
     },
     {
-      "name": "IT服务Ⅲ",
-      "netInflow": "29.98亿",
-      "changePct": "5.21%"
+      "name": "银行",
+      "netInflow": "8.62亿",
+      "changePct": "2.91%"
     }
   ],
   "status": "ok"
