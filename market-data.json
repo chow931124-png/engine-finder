@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-22T15:10:43.868Z",
-  "updatedAtCN": "2026-12-22 23:10",
-  "isTrading": false,
+  "updatedAt": "2026-12-23T06:47:45.415Z",
+  "updatedAtCN": "2026-12-23 14:47",
+  "isTrading": true,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3603.06",
-      "changePct": "-0.58"
+      "price": "3581.61",
+      "changePct": "-0.60"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 520,
-    "fall": 1788
+    "rise": 382,
+    "fall": 1936
   },
   "sectorFlow": [
     {
-      "name": "食品饮料",
-      "netInflow": "10.46亿",
-      "changePct": "3.09%"
+      "name": "其他农产品加工",
+      "netInflow": "10.56亿",
+      "changePct": "26.92%"
     },
     {
-      "name": "稀土",
-      "netInflow": "9.17亿",
-      "changePct": "11.50%"
+      "name": "农产品加工",
+      "netInflow": "9.90亿",
+      "changePct": "18.33%"
     },
     {
-      "name": "白酒Ⅲ",
-      "netInflow": "8.82亿",
-      "changePct": "5.77%"
+      "name": "农林牧渔",
+      "netInflow": "9.33亿",
+      "changePct": "5.20%"
     },
     {
-      "name": "白酒Ⅱ",
-      "netInflow": "8.82亿",
-      "changePct": "5.77%"
+      "name": "厨房小家电",
+      "netInflow": "6.99亿",
+      "changePct": "11.90%"
     },
     {
-      "name": "银行",
-      "netInflow": "8.62亿",
-      "changePct": "2.91%"
+      "name": "电子化学品Ⅲ",
+      "netInflow": "5.06亿",
+      "changePct": "2.70%"
     }
   ],
   "status": "ok"
