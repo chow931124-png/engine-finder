@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-23T14:32:50.277Z",
-  "updatedAtCN": "2026-12-23 22:32",
-  "isTrading": false,
+  "updatedAt": "2026-12-24T06:55:54.106Z",
+  "updatedAtCN": "2026-12-24 14:55",
+  "isTrading": true,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3578.63",
-      "changePct": "-0.68"
+      "price": "3582.49",
+      "changePct": "0.11"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 374,
-    "fall": 1956
+    "rise": 1204,
+    "fall": 1055
   },
   "sectorFlow": [
     {
-      "name": "其他农产品加工",
-      "netInflow": "10.62亿",
-      "changePct": "26.49%"
+      "name": "机械设备",
+      "netInflow": "43.12亿",
+      "changePct": "3.43%"
     },
     {
-      "name": "农产品加工",
-      "netInflow": "10.01亿",
-      "changePct": "17.97%"
+      "name": "汽车零部件",
+      "netInflow": "32.28亿",
+      "changePct": "5.20%"
     },
     {
-      "name": "农林牧渔",
-      "netInflow": "9.22亿",
-      "changePct": "4.89%"
+      "name": "汽车",
+      "netInflow": "30.02亿",
+      "changePct": "4.25%"
     },
     {
-      "name": "厨房小家电",
-      "netInflow": "7.00亿",
-      "changePct": "11.72%"
+      "name": "底盘与发动机系统",
+      "netInflow": "22.33亿",
+      "changePct": "6.74%"
     },
     {
-      "name": "电子化学品Ⅲ",
-      "netInflow": "4.77亿",
-      "changePct": "2.42%"
+      "name": "通用设备",
+      "netInflow": "21.51亿",
+      "changePct": "4.14%"
     }
   ],
   "status": "ok"
