@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-24T06:55:54.106Z",
-  "updatedAtCN": "2026-12-24 14:55",
-  "isTrading": true,
+  "updatedAt": "2026-12-24T14:34:46.407Z",
+  "updatedAtCN": "2026-12-24 22:34",
+  "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3582.49",
-      "changePct": "0.11"
+      "price": "3583.72",
+      "changePct": "0.14"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 1204,
-    "fall": 1055
+    "rise": 1214,
+    "fall": 1024
   },
   "sectorFlow": [
     {
       "name": "机械设备",
-      "netInflow": "43.12亿",
-      "changePct": "3.43%"
+      "netInflow": "44.23亿",
+      "changePct": "3.46%"
     },
     {
       "name": "汽车零部件",
-      "netInflow": "32.28亿",
-      "changePct": "5.20%"
+      "netInflow": "32.69亿",
+      "changePct": "5.17%"
     },
     {
       "name": "汽车",
-      "netInflow": "30.02亿",
-      "changePct": "4.25%"
+      "netInflow": "30.73亿",
+      "changePct": "4.27%"
     },
     {
       "name": "底盘与发动机系统",
-      "netInflow": "22.33亿",
-      "changePct": "6.74%"
+      "netInflow": "22.42亿",
+      "changePct": "6.67%"
     },
     {
       "name": "通用设备",
-      "netInflow": "21.51亿",
-      "changePct": "4.14%"
+      "netInflow": "22.23亿",
+      "changePct": "4.20%"
     }
   ],
   "status": "ok"
