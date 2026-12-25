@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-24T14:34:46.407Z",
-  "updatedAtCN": "2026-12-24 22:34",
+  "updatedAt": "2026-12-25T07:15:14.889Z",
+  "updatedAtCN": "2026-12-25 15:15",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3583.72",
-      "changePct": "0.14"
+      "price": "3557.74",
+      "changePct": "-0.72"
     },
     "volume": null
   },
   "marketTemp": {
     "limitUp": 576,
     "limitDown": 0,
-    "rise": 1214,
-    "fall": 1024
+    "rise": 382,
+    "fall": 1935
   },
   "sectorFlow": [
     {
-      "name": "机械设备",
-      "netInflow": "44.23亿",
-      "changePct": "3.46%"
+      "name": "横向通用软件",
+      "netInflow": "14.92亿",
+      "changePct": "5.68%"
     },
     {
-      "name": "汽车零部件",
-      "netInflow": "32.69亿",
-      "changePct": "5.17%"
+      "name": "稀土",
+      "netInflow": "11.64亿",
+      "changePct": "12.91%"
     },
     {
-      "name": "汽车",
-      "netInflow": "30.73亿",
-      "changePct": "4.27%"
+      "name": "软件开发",
+      "netInflow": "9.65亿",
+      "changePct": "1.93%"
     },
     {
-      "name": "底盘与发动机系统",
-      "netInflow": "22.42亿",
-      "changePct": "6.67%"
+      "name": "小金属",
+      "netInflow": "9.29亿",
+      "changePct": "5.06%"
     },
     {
-      "name": "通用设备",
-      "netInflow": "22.23亿",
-      "changePct": "4.20%"
+      "name": "电池化学品",
+      "netInflow": "5.90亿",
+      "changePct": "4.43%"
     }
   ],
   "status": "ok"
