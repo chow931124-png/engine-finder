@@ -1,21 +1,47 @@
 {
-  "updatedAt": "2026-12-30T07:30:44.499Z",
-  "updatedAtCN": "2026-12-30 15:30",
+  "updatedAt": "2026-12-31T07:35:02.395Z",
+  "updatedAtCN": "2026-12-31 15:35",
   "isTrading": false,
   "indices": {
     "sh": {
       "name": "上证指数",
-      "price": "3583.57",
-      "changePct": "0.59"
+      "price": "3610.97",
+      "changePct": "0.76"
     },
     "volume": null
   },
   "marketTemp": {
-    "limitUp": 0,
+    "limitUp": 576,
     "limitDown": 0,
-    "rise": 721,
-    "fall": 1582
+    "rise": 1939,
+    "fall": 356
   },
-  "sectorFlow": [],
+  "sectorFlow": [
+    {
+      "name": "计算机",
+      "netInflow": "134.84亿",
+      "changePct": "7.26%"
+    },
+    {
+      "name": "软件开发",
+      "netInflow": "57.45亿",
+      "changePct": "6.92%"
+    },
+    {
+      "name": "IT服务Ⅲ",
+      "netInflow": "56.54亿",
+      "changePct": "8.69%"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "netInflow": "56.54亿",
+      "changePct": "8.69%"
+    },
+    {
+      "name": "有色金属",
+      "netInflow": "52.13亿",
+      "changePct": "5.89%"
+    }
+  ],
   "status": "ok"
 }
